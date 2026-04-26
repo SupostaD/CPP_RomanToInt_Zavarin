@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CPP_RomanToInt_Zavarin.vcxproj" Id="7f9d5574-2309-42fb-8183-b32be701b5e7" />
+</Solution>
